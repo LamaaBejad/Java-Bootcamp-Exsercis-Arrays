@@ -72,7 +72,6 @@ public class Main {
         int[] number3 = {20, 30, 40};
         System.out.println("Original array: " + Arrays.toString(number3));
 
-        // create a new ArrayList and copy all elements into it
         ArrayList<Integer> newList = new ArrayList<>();
         for (int num : number3) {
             newList.add(num);
